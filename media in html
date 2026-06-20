@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport-width=device-width, intial scale=1.o">
+        <title>the ultimate pizza blog</title>
+    </head>
+    <body>
+        <header>
+            <h1> the pizza diaries</h1>
+            <P>a blog dedicated to the cheesy, saucy, and crusty goodness of the world's favorite food.</P>
+            </header>
+
+         <main>
+            <article>
+                <h2>the histor of neapolitan pizza</h2>
+                <p>pizza orginated in naples area of southern Italy. it is traditionally made with dough, sauce, cheese, and various topping. the magic starts with a perfectly crafted dough and goes into a blistering hot oven to achieve that signature wood-fired crust.</p>
+                </article>
+
+                <article>
+                    <h2>top 5 pizza toppings</h2>
+                    <P>everyone has a favorite,but the classics never dissapoint. some of the most common toppings include.</P>
+                    <ul>
+                        <LI><strong>mozzerella:</strong> the stretch and melt king.</LI>
+                        <LI><strong>pepperoni:</strong> a spicy fan favorite.</LI>
+                        <li><strong>fresh basil:</strong> adds a fresh, peppery finish.</li>
+                        <li><strong>sausage:</strong> the sausages are wonderfully around our pizza</li>
+                        <li><strong>Tomatoes:</strong> the sweet and acidic base of any good pizza.</li>
+                    </ul>
+                </article>
+         </main>
+
+         <footer>
+            <P>stay tuned for more delicious updates!</P>
+         </footer>
+    </body>
+</html>
